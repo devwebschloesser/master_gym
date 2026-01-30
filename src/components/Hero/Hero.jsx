@@ -21,7 +21,7 @@ const Hero = () => {
   };
 
   const openVideo = () => {
-    // Aqui você pode adicionar a URL do vídeo da academia
+    // Aqui adiciona a URL do vídeo de alguma academia academia
     // Por exemplo: window.open('https://youtube.com/watch?v=VIDEO_ID', '_blank');
     alert('Vídeo em breve! Entre em contato para conhecer nossa estrutura.');
   };

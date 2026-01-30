@@ -14,7 +14,7 @@ import {
 
 const Pricing = () => {
   const openWhatsAppWithPlan = (planName, planPrice) => {
-    const phoneNumber = "5511999999999";
+    const phoneNumber = "5551992887395";
     const message = `Olá! Quero o plano *${planName}* (${planPrice}/mês) da Performance Master!\n\nPodemos conversar sobre os detalhes e como começar minha jornada fitness?`;
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
@@ -23,7 +23,7 @@ const Pricing = () => {
   const plans = [
     {
       name: "Básico",
-      price: "R$ 89",
+      price: "R$ 89,00",
       period: "/mês",
       features: [
         "Acesso à musculação",
@@ -36,7 +36,7 @@ const Pricing = () => {
     },
     {
       name: "Premium",
-      price: "R$ 149",
+      price: "R$ 149,00",
       period: "/mês",
       features: [
         "Tudo do plano Básico",
@@ -50,7 +50,7 @@ const Pricing = () => {
     },
     {
       name: "Master",
-      price: "R$ 199",
+      price: "R$ 199,00",
       period: "/mês",
       features: [
         "Tudo do plano Premium",
